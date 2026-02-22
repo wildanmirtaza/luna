@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luna</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Luna</h1>
+  <div class="subtitle">
+  </div>
+
+  <div class="card">
+    <h3>Input</h3>
+
+    <form id="formJahit">
+
+      <!-- 1 -->
+      <input type="date" id="tanggalMasuk" required />
+
+      <!-- 2 -->
+      <input type="text" id="namaSales" placeholder="Sales" />
+
+      <!-- 3 -->
+      <input type="text" id="namaCustomer" placeholder="Customer" required />
+
+      <!-- 4 -->
+      <input type="text" id="alamat" placeholder="Alamat" />
+
+      <!-- 5 -->
+      <input type="text" id="noHp" placeholder="No HP" />
+
+      <!-- 6 -->
+      <input type="text" id="namaProduk" placeholder="Nama Produk" required />
+
+      <!-- 7 -->
+      <input type="text" id="size" placeholder="Size" />
+
+      <!-- 8 -->
+      <input type="text" id="panjang" placeholder="PJ" />
+
+      <!-- 9 -->
+      <input type="text" id="lengan" placeholder="PL" />
+
+      <!-- 10 -->
+      <input type="text" id="lingkarDada" placeholder="LD" />
+
+      <!-- 11 -->
+      <input type="text" id="note" placeholder="Note" />
+
+      <button type="submit">Save</button>
+
+    </form>
+  </div>
+
+  <div class="card">
+    
+  <div class="card-header">
+    <h2>Data</h2>
+    <button class="export-btn" onclick="exportToExcel()">
+      Export
+    </button>
+  </div>
+
+    <div style="overflow-x:auto;">
+      <table>
+<thead>
+  <tr>
+    <th>Tanggal</th>
+    <th>Sales</th>
+    <th>Customer</th>
+    <th>Alamat</th>
+    <th>No HP</th>
+    <th>Produk</th>
+    <th>Size</th>
+    <th>PJ</th>
+    <th>PL</th>
+    <th>LD</th>
+    <th>Note</th>
+  </tr>
+</thead>
+        <tbody id="listData"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
